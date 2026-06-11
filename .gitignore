@@ -1,0 +1,20 @@
+# Virtual Environment
+bloodbridge_env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+
+# Environment Variables
+.env
+
+# Flask
+instance/
+
+# VS Code
+.vscode/
